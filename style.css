@@ -1,0 +1,39 @@
+:root {
+    --primary: #6366f1;
+    --secondary: #8b5cf6;
+    --dark: #0f172a;
+    --darker: #020617;
+  }
+  
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, var(--darker), var(--dark));
+    color: white;
+    overflow-x: hidden;
+  }
+  
+  .hero-bg {
+    background: radial-gradient(ellipse at bottom, var(--darker) 0%, var(--dark) 100%);
+  }
+  
+  .gradient-text {
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  
+  section {
+    scroll-margin-top: 80px;
+  }
+  
+  input, textarea {
+    background: rgba(15, 23, 42, 0.7) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  }
+  
+  input:focus, textarea:focus {
+    outline: none;
+    border-color: var(--primary) !important;
+  }
+  
